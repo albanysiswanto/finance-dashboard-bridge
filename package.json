@@ -1,0 +1,19 @@
+{
+  "name": "finance-dashboard-bridge",
+  "version": "2.0.0",
+  "description": "Bridge API: data pasar Indonesia (IHSG + top gainers IDX), kripto (BTC, ETH, SOL), dan global (emas, S&P 500) untuk dashboard ESP32",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "yahoo-finance2": "^3.15.3"
+  }
+}
